@@ -3,3 +3,7 @@ Adding more data from the sql
 adding one more line for conflict checking
 Adding some more data to the sql server.
 Hey added more data for the master branch
+
+
+
+bug fixed in the line number 7
